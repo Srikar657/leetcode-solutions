@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 131 | 131 |
+| Easy | 132 | 132 |
 | Medium | 109 | 109 |
 | Hard | 3 | 3 |
-| **Total** | **243** | **243** |
+| **Total** | **244** | **244** |
 
-243 problem(s), 243 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-11-21).
+244 problem(s), 244 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-11-27).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 225 |
+| Python | 226 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (131)</summary>
+<details><summary><b>Easy</b> (132)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -142,6 +142,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3210 | [Find the Encrypted String](https://leetcode.com/problems/find-the-encrypted-string/) | Python | [folder](Easy/3210-find-the-encrypted-string/) |
 | 3314 | [Construct the Minimum Bitwise Array I](https://leetcode.com/problems/construct-the-minimum-bitwise-array-i/) | Python | [folder](Easy/3314-construct-the-minimum-bitwise-array-i/) |
 | 3345 | [Smallest Divisible Digit Product I](https://leetcode.com/problems/smallest-divisible-digit-product-i/) | Python | [folder](Easy/3345-smallest-divisible-digit-product-i/) |
+| 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Python | [folder](Easy/3360-stone-removal-game/) |
 | 3364 | [Minimum Positive Sum Subarray ](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Python | [folder](Easy/3364-minimum-positive-sum-subarray/) |
 | 3471 | [Find the Largest Almost Missing Integer](https://leetcode.com/problems/find-the-largest-almost-missing-integer/) | Python | [folder](Easy/3471-find-the-largest-almost-missing-integer/) |
 | 3483 | [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) | Python | [folder](Easy/3483-unique-3-digit-even-numbers/) |

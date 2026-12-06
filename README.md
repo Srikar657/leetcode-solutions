@@ -7,18 +7,18 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 133 | 133 |
-| Medium | 109 | 109 |
+| Medium | 110 | 110 |
 | Hard | 3 | 3 |
-| **Total** | **245** | **245** |
+| **Total** | **246** | **246** |
 
-245 problem(s), 245 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-05).
+246 problem(s), 246 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-06).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 227 |
+| Python | 228 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -166,7 +166,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (109)</summary>
+<details><summary><b>Medium</b> (110)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -272,6 +272,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3121 | [Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) | Python | [folder](Medium/3121-count-the-number-of-special-characters-ii/) |
 | 3499 | [Maximize Active Section with Trade I](https://leetcode.com/problems/maximize-active-section-with-trade-i/) | Python | [folder](Medium/3499-maximize-active-section-with-trade-i/) |
 | 3517 | [Smallest Palindromic Rearrangement I](https://leetcode.com/problems/smallest-palindromic-rearrangement-i/) | Python | [folder](Medium/3517-smallest-palindromic-rearrangement-i/) |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Python | [folder](Medium/3561-resulting-string-after-adjacent-removals/) |
 | 3612 | [Process String with Special Operations I](https://leetcode.com/problems/process-string-with-special-operations-i/) | Python | [folder](Medium/3612-process-string-with-special-operations-i/) |
 | 3693 | [Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | Python | [folder](Medium/3693-climbing-stairs-ii/) |
 | 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | Python | [folder](Medium/3723-maximize-sum-of-squares-of-digits/) |

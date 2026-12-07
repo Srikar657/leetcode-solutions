@@ -7,18 +7,18 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 133 | 133 |
-| Medium | 110 | 110 |
+| Medium | 111 | 111 |
 | Hard | 3 | 3 |
-| **Total** | **246** | **246** |
+| **Total** | **247** | **247** |
 
-246 problem(s), 246 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-06).
+247 problem(s), 247 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-07).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 228 |
+| Python | 229 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -166,7 +166,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (110)</summary>
+<details><summary><b>Medium</b> (111)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -205,6 +205,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 164 | [Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Python | [folder](Medium/0164-maximum-gap/) |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Python | [folder](Medium/0167-two-sum-ii-input-array-is-sorted/) |
 | 179 | [Largest Number](https://leetcode.com/problems/largest-number/) | Python | [folder](Medium/0179-largest-number/) |
+| 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Python | [folder](Medium/0189-rotate-array/) |
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Python | [folder](Medium/0198-house-robber/) |
 | 201 | [Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range/) | Python | [folder](Medium/0201-bitwise-and-of-numbers-range/) |
 | 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Python | [folder](Medium/0209-minimum-size-subarray-sum/) |

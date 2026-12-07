@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (118)
+## Array (119)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -34,6 +34,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #167 [Two Sum II - Input Array Is Sorted](Medium/0167-two-sum-ii-input-array-is-sorted/) - Medium
 - #169 [Majority Element](Easy/0169-majority-element/) - Easy
 - #179 [Largest Number](Medium/0179-largest-number/) - Medium
+- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
 - #198 [House Robber](Medium/0198-house-robber/) - Medium
 - #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
 - #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
@@ -195,7 +196,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 - #3884 [First Matching Character From Both Ends](Easy/3884-first-matching-character-from-both-ends/) - Easy
 
-## Math (52)
+## Math (53)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #7 [Reverse Integer](Medium/0007-reverse-integer/) - Medium
@@ -209,6 +210,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
 - #89 [Gray Code](Medium/0089-gray-code/) - Medium
 - #150 [Evaluate Reverse Polish Notation](Medium/0150-evaluate-reverse-polish-notation/) - Medium
+- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
 - #224 [Basic Calculator](Hard/0224-basic-calculator/) - Hard
 - #231 [Power of Two](Easy/0231-power-of-two/) - Easy
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
@@ -374,7 +376,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1910 [Remove All Occurrences of a Substring](Medium/1910-remove-all-occurrences-of-a-substring/) - Medium
 - #3561 [Resulting String After Adjacent Removals](Medium/3561-resulting-string-after-adjacent-removals/) - Medium
 
-## Two Pointers (29)
+## Two Pointers (30)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -390,6 +392,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #151 [Reverse Words in a String](Medium/0151-reverse-words-in-a-string/) - Medium
 - #160 [Intersection of Two Linked Lists](Easy/0160-intersection-of-two-linked-lists/) - Easy
 - #167 [Two Sum II - Input Array Is Sorted](Medium/0167-two-sum-ii-input-array-is-sorted/) - Medium
+- #189 [Rotate Array](Medium/0189-rotate-array/) - Medium
 - #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
 - #283 [Move Zeroes](Easy/0283-move-zeroes/) - Easy
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium

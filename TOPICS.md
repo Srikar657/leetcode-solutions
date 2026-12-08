@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (119)
+## Array (120)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -65,6 +65,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
 - #744 [Find Smallest Letter Greater Than Target](Easy/0744-find-smallest-letter-greater-than-target/) - Easy
 - #875 [Koko Eating Bananas](Medium/0875-koko-eating-bananas/) - Medium
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
 - #977 [Squares of a Sorted Array](Easy/0977-squares-of-a-sorted-array/) - Easy
 - #1046 [Last Stone Weight](Easy/1046-last-stone-weight/) - Easy
@@ -252,6 +253,52 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
+## Sorting (43)
+
+- #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
+- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
+- #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
+- #169 [Majority Element](Easy/0169-majority-element/) - Easy
+- #179 [Largest Number](Medium/0179-largest-number/) - Medium
+- #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
+- #217 [Contains Duplicate](Easy/0217-contains-duplicate/) - Easy
+- #242 [Valid Anagram](Easy/0242-valid-anagram/) - Easy
+- #268 [Missing Number](Easy/0268-missing-number/) - Easy
+- #274 [H-Index](Medium/0274-h-index/) - Medium
+- #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
+- #349 [Intersection of Two Arrays](Easy/0349-intersection-of-two-arrays/) - Easy
+- #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
+- #389 [Find the Difference](Easy/0389-find-the-difference/) - Easy
+- #406 [Queue Reconstruction by Height](Medium/0406-queue-reconstruction-by-height/) - Medium
+- #435 [Non-overlapping Intervals](Medium/0435-non-overlapping-intervals/) - Medium
+- #442 [Find All Duplicates in an Array](Medium/0442-find-all-duplicates-in-an-array/) - Medium
+- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
+- #462 [Minimum Moves to Equal Array Elements II](Medium/0462-minimum-moves-to-equal-array-elements-ii/) - Medium
+- #561 [Array Partition](Easy/0561-array-partition/) - Easy
+- #628 [Maximum Product of Three Numbers](Easy/0628-maximum-product-of-three-numbers/) - Easy
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
+- #977 [Squares of a Sorted Array](Easy/0977-squares-of-a-sorted-array/) - Easy
+- #1051 [Height Checker](Easy/1051-height-checker/) - Easy
+- #1200 [Minimum Absolute Difference](Easy/1200-minimum-absolute-difference/) - Easy
+- #1288 [Remove Covered Intervals](Medium/1288-remove-covered-intervals/) - Medium
+- #1331 [Rank Transform of an Array](Easy/1331-rank-transform-of-an-array/) - Easy
+- #1385 [Find the Distance Value Between Two Arrays](Easy/1385-find-the-distance-value-between-two-arrays/) - Easy
+- #1464 [Maximum Product of Two Elements in an Array](Easy/1464-maximum-product-of-two-elements-in-an-array/) - Easy
+- #1502 [Can Make Arithmetic Progression From Sequence](Easy/1502-can-make-arithmetic-progression-from-sequence/) - Easy
+- #1833 [Maximum Ice Cream Bars](Medium/1833-maximum-ice-cream-bars/) - Medium
+- #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
+- #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
+- #2144 [Minimum Cost of Buying Candies With Discount](Easy/2144-minimum-cost-of-buying-candies-with-discount/) - Easy
+- #2148 [Count Elements With Strictly Smaller and Greater Elements ](Easy/2148-count-elements-with-strictly-smaller-and-greater-elements/) - Easy
+- #2996 [Smallest Missing Integer Greater Than Sequential Prefix Sum](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) - Easy
+- #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
+- #3074 [Apple Redistribution into Boxes](Easy/3074-apple-redistribution-into-boxes/) - Easy
+- #3075 [Maximize Happiness of Selected Children](Medium/3075-maximize-happiness-of-selected-children/) - Medium
+- #3517 [Smallest Palindromic Rearrangement I](Medium/3517-smallest-palindromic-rearrangement-i/) - Medium
+- #3536 [Maximum Product of Two Digits](Easy/3536-maximum-product-of-two-digits/) - Easy
+- #3727 [Maximum Alternating Sum of Squares](Medium/3727-maximum-alternating-sum-of-squares/) - Medium
+- #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
+
 ## Hash Table (42)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
@@ -297,51 +344,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
-## Sorting (42)
-
-- #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
-- #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
-- #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
-- #169 [Majority Element](Easy/0169-majority-element/) - Easy
-- #179 [Largest Number](Medium/0179-largest-number/) - Medium
-- #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
-- #217 [Contains Duplicate](Easy/0217-contains-duplicate/) - Easy
-- #242 [Valid Anagram](Easy/0242-valid-anagram/) - Easy
-- #268 [Missing Number](Easy/0268-missing-number/) - Easy
-- #274 [H-Index](Medium/0274-h-index/) - Medium
-- #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
-- #349 [Intersection of Two Arrays](Easy/0349-intersection-of-two-arrays/) - Easy
-- #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
-- #389 [Find the Difference](Easy/0389-find-the-difference/) - Easy
-- #406 [Queue Reconstruction by Height](Medium/0406-queue-reconstruction-by-height/) - Medium
-- #435 [Non-overlapping Intervals](Medium/0435-non-overlapping-intervals/) - Medium
-- #442 [Find All Duplicates in an Array](Medium/0442-find-all-duplicates-in-an-array/) - Medium
-- #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
-- #462 [Minimum Moves to Equal Array Elements II](Medium/0462-minimum-moves-to-equal-array-elements-ii/) - Medium
-- #561 [Array Partition](Easy/0561-array-partition/) - Easy
-- #628 [Maximum Product of Three Numbers](Easy/0628-maximum-product-of-three-numbers/) - Easy
-- #977 [Squares of a Sorted Array](Easy/0977-squares-of-a-sorted-array/) - Easy
-- #1051 [Height Checker](Easy/1051-height-checker/) - Easy
-- #1200 [Minimum Absolute Difference](Easy/1200-minimum-absolute-difference/) - Easy
-- #1288 [Remove Covered Intervals](Medium/1288-remove-covered-intervals/) - Medium
-- #1331 [Rank Transform of an Array](Easy/1331-rank-transform-of-an-array/) - Easy
-- #1385 [Find the Distance Value Between Two Arrays](Easy/1385-find-the-distance-value-between-two-arrays/) - Easy
-- #1464 [Maximum Product of Two Elements in an Array](Easy/1464-maximum-product-of-two-elements-in-an-array/) - Easy
-- #1502 [Can Make Arithmetic Progression From Sequence](Easy/1502-can-make-arithmetic-progression-from-sequence/) - Easy
-- #1833 [Maximum Ice Cream Bars](Medium/1833-maximum-ice-cream-bars/) - Medium
-- #1846 [Maximum Element After Decreasing and Rearranging](Medium/1846-maximum-element-after-decreasing-and-rearranging/) - Medium
-- #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
-- #2144 [Minimum Cost of Buying Candies With Discount](Easy/2144-minimum-cost-of-buying-candies-with-discount/) - Easy
-- #2148 [Count Elements With Strictly Smaller and Greater Elements ](Easy/2148-count-elements-with-strictly-smaller-and-greater-elements/) - Easy
-- #2996 [Smallest Missing Integer Greater Than Sequential Prefix Sum](Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) - Easy
-- #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
-- #3074 [Apple Redistribution into Boxes](Easy/3074-apple-redistribution-into-boxes/) - Easy
-- #3075 [Maximize Happiness of Selected Children](Medium/3075-maximize-happiness-of-selected-children/) - Medium
-- #3517 [Smallest Palindromic Rearrangement I](Medium/3517-smallest-palindromic-rearrangement-i/) - Medium
-- #3536 [Maximum Product of Two Digits](Easy/3536-maximum-product-of-two-digits/) - Easy
-- #3727 [Maximum Alternating Sum of Squares](Medium/3727-maximum-alternating-sum-of-squares/) - Medium
-- #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
-
 ## Stack (31)
 
 - #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
@@ -376,7 +378,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1910 [Remove All Occurrences of a Substring](Medium/1910-remove-all-occurrences-of-a-substring/) - Medium
 - #3561 [Resulting String After Adjacent Removals](Medium/3561-resulting-string-after-adjacent-removals/) - Medium
 
-## Two Pointers (30)
+## Two Pointers (31)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -402,6 +404,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
 - #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
 - #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #977 [Squares of a Sorted Array](Easy/0977-squares-of-a-sorted-array/) - Easy
 - #1385 [Find the Distance Value Between Two Arrays](Easy/1385-find-the-distance-value-between-two-arrays/) - Easy
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
@@ -409,7 +412,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 - #3884 [First Matching Character From Both Ends](Easy/3884-first-matching-character-from-both-ends/) - Easy
 
-## Greedy (24)
+## Greedy (25)
 
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
 - #45 [Jump Game II](Medium/0045-jump-game-ii/) - Medium
@@ -420,6 +423,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #435 [Non-overlapping Intervals](Medium/0435-non-overlapping-intervals/) - Medium
 - #561 [Array Partition](Easy/0561-array-partition/) - Easy
 - #678 [Valid Parenthesis String](Medium/0678-valid-parenthesis-string/) - Medium
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
 - #1081 [Smallest Subsequence of Distinct Characters](Medium/1081-smallest-subsequence-of-distinct-characters/) - Medium
 - #1541 [Minimum Insertions to Balance a Parentheses String](Medium/1541-minimum-insertions-to-balance-a-parentheses-string/) - Medium
@@ -856,6 +860,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Radix Sort (1)
 
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
+
+## Timsort (1)
+
+- #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 
 ## Trie (1)
 

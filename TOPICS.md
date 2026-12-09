@@ -125,7 +125,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 - #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
-## String (70)
+## String (71)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -158,6 +158,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #516 [Longest Palindromic Subsequence](Medium/0516-longest-palindromic-subsequence/) - Medium
 - #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
 - #678 [Valid Parenthesis String](Medium/0678-valid-parenthesis-string/) - Medium
+- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #796 [Rotate String](Easy/0796-rotate-string/) - Easy
 - #856 [Score of Parentheses](Medium/0856-score-of-parentheses/) - Medium
 - #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
@@ -345,7 +346,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
-## Two Pointers (32)
+## Two Pointers (33)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -371,6 +372,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
 - #443 [String Compression](Medium/0443-string-compression/) - Medium
 - #647 [Palindromic Substrings](Medium/0647-palindromic-substrings/) - Medium
+- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #977 [Squares of a Sorted Array](Easy/0977-squares-of-a-sorted-array/) - Easy
@@ -414,7 +416,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1910 [Remove All Occurrences of a Substring](Medium/1910-remove-all-occurrences-of-a-substring/) - Medium
 - #3561 [Resulting String After Adjacent Removals](Medium/3561-resulting-string-after-adjacent-removals/) - Medium
 
-## Greedy (25)
+## Greedy (26)
 
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
 - #45 [Jump Game II](Medium/0045-jump-game-ii/) - Medium
@@ -425,6 +427,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #435 [Non-overlapping Intervals](Medium/0435-non-overlapping-intervals/) - Medium
 - #561 [Array Partition](Easy/0561-array-partition/) - Easy
 - #678 [Valid Parenthesis String](Medium/0678-valid-parenthesis-string/) - Medium
+- #680 [Valid Palindrome II](Easy/0680-valid-palindrome-ii/) - Easy
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #921 [Minimum Add to Make Parentheses Valid](Medium/0921-minimum-add-to-make-parentheses-valid/) - Medium
 - #1081 [Smallest Subsequence of Distinct Characters](Medium/1081-smallest-subsequence-of-distinct-characters/) - Medium

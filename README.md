@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 133 | 133 |
+| Easy | 134 | 134 |
 | Medium | 113 | 113 |
 | Hard | 3 | 3 |
-| **Total** | **249** | **249** |
+| **Total** | **250** | **250** |
 
-249 problem(s), 249 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-08).
+250 problem(s), 250 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-09).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 231 |
+| Python | 232 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (133)</summary>
+<details><summary><b>Easy</b> (134)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -85,6 +85,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 561 | [Array Partition](https://leetcode.com/problems/array-partition/) | Python | [folder](Easy/0561-array-partition/) |
 | 628 | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/) | Python | [folder](Easy/0628-maximum-product-of-three-numbers/) |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Python | [folder](Easy/0643-maximum-average-subarray-i/) |
+| 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Python | [folder](Easy/0680-valid-palindrome-ii/) |
 | 682 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Python | [folder](Easy/0682-baseball-game/) |
 | 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Python | [folder](Easy/0700-search-in-a-binary-search-tree/) |
 | 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Python | [folder](Easy/0744-find-smallest-letter-greater-than-target/) |

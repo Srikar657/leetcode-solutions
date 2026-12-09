@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 134 | 134 |
+| Easy | 135 | 135 |
 | Medium | 113 | 113 |
 | Hard | 3 | 3 |
-| **Total** | **250** | **250** |
+| **Total** | **251** | **251** |
 
-250 problem(s), 250 solution file(s) in this repository.
+251 problem(s), 251 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-09).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 232 |
+| Python | 233 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (134)</summary>
+<details><summary><b>Easy</b> (135)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -91,6 +91,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Python | [folder](Easy/0744-find-smallest-letter-greater-than-target/) |
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Python | [folder](Easy/0796-rotate-string/) |
 | 836 | [Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/) | Python | [folder](Easy/0836-rectangle-overlap/) |
+| 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Python | [folder](Easy/0844-backspace-string-compare/) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python | [folder](Easy/0876-middle-of-the-linked-list/) |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Python | [folder](Easy/0977-squares-of-a-sorted-array/) |
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | Python | [folder](Easy/1021-remove-outermost-parentheses/) |

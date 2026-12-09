@@ -1,4 +1,3 @@
-from collections import defaultdict
 class Solution(object):
     def characterReplacement(self, s, k):
         """
@@ -6,15 +5,13 @@ class Solution(object):
         :type k: int
         :rtype: int
         """
-        count = defaultdict(int)
-        left = 0
-        max_count = 0
-        result = 0
-        for right in range(len(s)):
-            count[s[right]] += 1
-            max_count = max(max_count, count[s[right]])
-            while (right - left + 1) - max_count > k:
-                count[s[left]] -= 1
-                left += 1
-            result = max(result, right - left + 1)
-        return result
+        freq=[0]*26
+        l=0
+        ans=0
+        for r in range(len(s)):
+            freq[ord(s[r])-65]+=1
+            while (r-l+1)-max(freq)>k:
+                freq[ord(s[l])-65]-=1
+                l+=1
+            ans=max(ans,r-l+1)
+        return ans

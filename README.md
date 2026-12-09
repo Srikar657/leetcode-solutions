@@ -7,18 +7,18 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 133 | 133 |
-| Medium | 112 | 112 |
+| Medium | 113 | 113 |
 | Hard | 3 | 3 |
-| **Total** | **248** | **248** |
+| **Total** | **249** | **249** |
 
-248 problem(s), 248 solution file(s) in this repository.
+249 problem(s), 249 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-08).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 230 |
+| Python | 231 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -166,7 +166,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (112)</summary>
+<details><summary><b>Medium</b> (113)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -228,6 +228,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Python | [folder](Medium/0424-longest-repeating-character-replacement/) |
 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Python | [folder](Medium/0435-non-overlapping-intervals/) |
 | 442 | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Python | [folder](Medium/0442-find-all-duplicates-in-an-array/) |
+| 443 | [String Compression](https://leetcode.com/problems/string-compression/) | Python | [folder](Medium/0443-string-compression/) |
 | 445 | [Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/) | Python | [folder](Medium/0445-add-two-numbers-ii/) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python | [folder](Medium/0451-sort-characters-by-frequency/) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Python | [folder](Medium/0462-minimum-moves-to-equal-array-elements-ii/) |

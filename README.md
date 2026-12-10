@@ -7,18 +7,18 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 136 | 136 |
-| Medium | 114 | 114 |
+| Medium | 115 | 115 |
 | Hard | 3 | 3 |
-| **Total** | **253** | **253** |
+| **Total** | **254** | **254** |
 
-253 problem(s), 253 solution file(s) in this repository.
+254 problem(s), 254 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-10).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 235 |
+| Python | 236 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -169,7 +169,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (114)</summary>
+<details><summary><b>Medium</b> (115)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -195,6 +195,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python | [folder](Medium/0075-sort-colors/) |
 | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Python | [folder](Medium/0078-subsets/) |
 | 89 | [Gray Code](https://leetcode.com/problems/gray-code/) | Python | [folder](Medium/0089-gray-code/) |
+| 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | Python | [folder](Medium/0092-reverse-linked-list-ii/) |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Python | [folder](Medium/0102-binary-tree-level-order-traversal/) |
 | 107 | [Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/) | Python | [folder](Medium/0107-binary-tree-level-order-traversal-ii/) |
 | 137 | [Single Number II](https://leetcode.com/problems/single-number-ii/) | Python | [folder](Medium/0137-single-number-ii/) |

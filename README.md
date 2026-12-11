@@ -12,7 +12,7 @@
 | **Total** | **254** | **254** |
 
 254 problem(s), 254 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-10).
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-11).
 
 ## Languages
 

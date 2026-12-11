@@ -4,19 +4,23 @@ class Solution(object):
         :type tokens: List[str]
         :rtype: int
         """
-        stack=[]
-        for t in tokens:
-            if t in "+-*/":
-                b = stack.pop()
-                a=stack.pop()
-                if t  == "+":
-                    stack.append(a+b)
-                elif t == "-":
-                    stack.append(a-b)
-                elif t == "*":
-                    stack.append(a*b)
-                else:
-                    stack.append(int(float(a)/b))
+        res=[]
+        for i in tokens:
+            if i == "+":
+                res.append(res.pop(-2)+res.pop(-1))
+            elif i == "-":
+                b = res.pop()
+                a = res.pop()
+                res.append(a-b)
+            elif i == "*":
+                res.append(res.pop(-2)*res.pop(-1))
+            elif i == "/":
+                b = res.pop()
+                a = res.pop()
+                n=(int(a//b))
+                if n<0 and a%b!=0:
+                    n+=1
+                res.append(n)
             else:
-                stack.append(int(t))
-        return stack[-1]
+                res.append(int(i))
+        return res[-1]

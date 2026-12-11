@@ -4,18 +4,20 @@ class Solution(object):
         :type s: str
         :rtype: str
         """
-        stack = []
-        curr_str = ""
-        num = 0
-        for ch in s:
-            if ch.isdigit():
-                num = num * 10 + int(ch)
-            elif ch == "[":
-                stack.append((curr_str, num))
-                curr_str, num = "", 0
-            elif ch == "]":
-                prev_str, repeat = stack.pop()
-                curr_str = prev_str + curr_str * repeat
+        res = []
+        for i in s:
+            if i == "]":
+                r = ""
+                while res[-1] != '[':
+                    r = res.pop()+r
+                res.pop()
+                n = ""
+                while res and res[-1].isdigit():
+                    n += res.pop()
+                res.append(r * int(n[::-1]))
             else:
-                curr_str += ch
-        return curr_str
+                res.append(i)
+        r = ""
+        for i in res:
+            r += i
+        return r

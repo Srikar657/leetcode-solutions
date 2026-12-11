@@ -125,7 +125,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 - #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
-## String (73)
+## String (74)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -149,6 +149,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #389 [Find the Difference](Easy/0389-find-the-difference/) - Easy
 - #392 [Is Subsequence](Easy/0392-is-subsequence/) - Easy
 - #394 [Decode String](Medium/0394-decode-string/) - Medium
+- #402 [Remove K Digits](Medium/0402-remove-k-digits/) - Medium
 - #409 [Longest Palindrome](Easy/0409-longest-palindrome/) - Easy
 - #412 [Fizz Buzz](Easy/0412-fizz-buzz/) - Easy
 - #424 [Longest Repeating Character Replacement](Medium/0424-longest-repeating-character-replacement/) - Medium
@@ -387,7 +388,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
 - #3884 [First Matching Character From Both Ends](Easy/3884-first-matching-character-from-both-ends/) - Easy
 
-## Stack (33)
+## Stack (34)
 
 - #20 [Valid Parentheses](Easy/0020-valid-parentheses/) - Easy
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
@@ -401,6 +402,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #234 [Palindrome Linked List](Easy/0234-palindrome-linked-list/) - Easy
 - #316 [Remove Duplicate Letters](Medium/0316-remove-duplicate-letters/) - Medium
 - #394 [Decode String](Medium/0394-decode-string/) - Medium
+- #402 [Remove K Digits](Medium/0402-remove-k-digits/) - Medium
 - #445 [Add Two Numbers II](Medium/0445-add-two-numbers-ii/) - Medium
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
 - #678 [Valid Parenthesis String](Medium/0678-valid-parenthesis-string/) - Medium
@@ -423,13 +425,14 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 - #3561 [Resulting String After Adjacent Removals](Medium/3561-resulting-string-after-adjacent-removals/) - Medium
 
-## Greedy (26)
+## Greedy (27)
 
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
 - #45 [Jump Game II](Medium/0045-jump-game-ii/) - Medium
 - #55 [Jump Game](Medium/0055-jump-game/) - Medium
 - #179 [Largest Number](Medium/0179-largest-number/) - Medium
 - #316 [Remove Duplicate Letters](Medium/0316-remove-duplicate-letters/) - Medium
+- #402 [Remove K Digits](Medium/0402-remove-k-digits/) - Medium
 - #409 [Longest Palindrome](Easy/0409-longest-palindrome/) - Easy
 - #435 [Non-overlapping Intervals](Medium/0435-non-overlapping-intervals/) - Medium
 - #561 [Array Partition](Easy/0561-array-partition/) - Easy
@@ -702,6 +705,15 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3499 [Maximize Active Section with Trade I](Medium/3499-maximize-active-section-with-trade-i/) - Medium
 - #3751 [Total Waviness of Numbers in Range I](Medium/3751-total-waviness-of-numbers-in-range-i/) - Medium
 
+## Monotonic Stack (6)
+
+- #316 [Remove Duplicate Letters](Medium/0316-remove-duplicate-letters/) - Medium
+- #402 [Remove K Digits](Medium/0402-remove-k-digits/) - Medium
+- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
+- #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
+- #1081 [Smallest Subsequence of Distinct Characters](Medium/1081-smallest-subsequence-of-distinct-characters/) - Medium
+- #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
+
 ## Breadth-First Search (5)
 
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
@@ -725,14 +737,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
 - #1260 [Shift 2D Grid](Easy/1260-shift-2d-grid/) - Easy
 - #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
-
-## Monotonic Stack (5)
-
-- #316 [Remove Duplicate Letters](Medium/0316-remove-duplicate-letters/) - Medium
-- #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
-- #739 [Daily Temperatures](Medium/0739-daily-temperatures/) - Medium
-- #1081 [Smallest Subsequence of Distinct Characters](Medium/1081-smallest-subsequence-of-distinct-characters/) - Medium
-- #1475 [Final Prices With a Special Discount in a Shop](Easy/1475-final-prices-with-a-special-discount-in-a-shop/) - Easy
 
 ## Backtracking (4)
 

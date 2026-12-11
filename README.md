@@ -7,18 +7,18 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 136 | 136 |
-| Medium | 115 | 115 |
+| Medium | 116 | 116 |
 | Hard | 3 | 3 |
-| **Total** | **254** | **254** |
+| **Total** | **255** | **255** |
 
-254 problem(s), 254 solution file(s) in this repository.
+255 problem(s), 255 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-11).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 236 |
+| Python | 237 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -169,7 +169,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (115)</summary>
+<details><summary><b>Medium</b> (116)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -228,6 +228,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 373 | [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | Python | [folder](Medium/0373-find-k-pairs-with-smallest-sums/) |
 | 378 | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | Python | [folder](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) |
 | 394 | [Decode String](https://leetcode.com/problems/decode-string/) | Python | [folder](Medium/0394-decode-string/) |
+| 402 | [Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | Python | [folder](Medium/0402-remove-k-digits/) |
 | 406 | [Queue Reconstruction by Height](https://leetcode.com/problems/queue-reconstruction-by-height/) | Python | [folder](Medium/0406-queue-reconstruction-by-height/) |
 | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Python | [folder](Medium/0424-longest-repeating-character-replacement/) |
 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Python | [folder](Medium/0435-non-overlapping-intervals/) |

@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (120)
+## Array (121)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -56,6 +56,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #435 [Non-overlapping Intervals](Medium/0435-non-overlapping-intervals/) - Medium
 - #442 [Find All Duplicates in an Array](Medium/0442-find-all-duplicates-in-an-array/) - Medium
 - #462 [Minimum Moves to Equal Array Elements II](Medium/0462-minimum-moves-to-equal-array-elements-ii/) - Medium
+- #485 [Max Consecutive Ones](Easy/0485-max-consecutive-ones/) - Easy
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
 - #560 [Subarray Sum Equals K](Medium/0560-subarray-sum-equals-k/) - Medium
 - #561 [Array Partition](Easy/0561-array-partition/) - Easy

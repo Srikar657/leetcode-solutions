@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 136 | 136 |
+| Easy | 137 | 137 |
 | Medium | 117 | 117 |
 | Hard | 3 | 3 |
-| **Total** | **256** | **256** |
+| **Total** | **257** | **257** |
 
-256 problem(s), 256 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-11).
+257 problem(s), 257 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-12).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 238 |
+| Python | 239 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (136)</summary>
+<details><summary><b>Easy</b> (137)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -79,6 +79,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | Python | [folder](Easy/0409-longest-palindrome/) |
 | 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Python | [folder](Easy/0412-fizz-buzz/) |
 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | Python | [folder](Easy/0441-arranging-coins/) |
+| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Python | [folder](Easy/0485-max-consecutive-ones/) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Python | [folder](Easy/0496-next-greater-element-i/) |
 | 504 | [Base 7](https://leetcode.com/problems/base-7/) | Python | [folder](Easy/0504-base-7/) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Python | [folder](Easy/0509-fibonacci-number/) |

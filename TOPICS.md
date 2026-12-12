@@ -126,7 +126,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 - #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
-## String (75)
+## String (76)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -178,6 +178,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1576 [Replace All ?'s to Avoid Consecutive Repeating Characters](Easy/1576-replace-all-s-to-avoid-consecutive-repeating-characters/) - Easy
 - #1614 [Maximum Nesting Depth of the Parentheses](Easy/1614-maximum-nesting-depth-of-the-parentheses/) - Easy
 - #1807 [Evaluate the Bracket Pairs of a String](Medium/1807-evaluate-the-bracket-pairs-of-a-string/) - Medium
+- #1869 [Longer Contiguous Segments of Ones than Zeros](Easy/1869-longer-contiguous-segments-of-ones-than-zeros/) - Easy
 - #1871 [Jump Game VII](Medium/1871-jump-game-vii/) - Medium
 - #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
 - #1910 [Remove All Occurrences of a Substring](Medium/1910-remove-all-occurrences-of-a-substring/) - Medium

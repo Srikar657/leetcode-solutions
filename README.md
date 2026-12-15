@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 141 | 141 |
+| Easy | 142 | 142 |
 | Medium | 117 | 117 |
 | Hard | 3 | 3 |
-| **Total** | **261** | **261** |
+| **Total** | **262** | **262** |
 
-261 problem(s), 261 solution file(s) in this repository.
+262 problem(s), 262 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-15).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 243 |
+| Python | 244 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (141)</summary>
+<details><summary><b>Easy</b> (142)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -62,6 +62,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Python | [folder](Easy/0206-reverse-linked-list/) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Python | [folder](Easy/0217-contains-duplicate/) |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Python | [folder](Easy/0219-contains-duplicate-ii/) |
+| 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Python | [folder](Easy/0226-invert-binary-tree/) |
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Python | [folder](Easy/0231-power-of-two/) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Python | [folder](Easy/0232-implement-queue-using-stacks/) |
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Python | [folder](Easy/0234-palindrome-linked-list/) |

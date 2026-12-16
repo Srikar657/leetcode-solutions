@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 143 | 143 |
+| Easy | 144 | 144 |
 | Medium | 117 | 117 |
 | Hard | 3 | 3 |
-| **Total** | **263** | **263** |
+| **Total** | **264** | **264** |
 
-263 problem(s), 263 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-15).
+264 problem(s), 264 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 245 |
+| Python | 246 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (143)</summary>
+<details><summary><b>Easy</b> (144)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -96,6 +96,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 836 | [Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/) | Python | [folder](Easy/0836-rectangle-overlap/) |
 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Python | [folder](Easy/0844-backspace-string-compare/) |
 | 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Python | [folder](Easy/0876-middle-of-the-linked-list/) |
+| 938 | [Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/) | Python | [folder](Easy/0938-range-sum-of-bst/) |
 | 965 | [Univalued Binary Tree](https://leetcode.com/problems/univalued-binary-tree/) | Python | [folder](Easy/0965-univalued-binary-tree/) |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Python | [folder](Easy/0977-squares-of-a-sorted-array/) |
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | Python | [folder](Easy/1021-remove-outermost-parentheses/) |

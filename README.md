@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 144 | 144 |
+| Easy | 145 | 145 |
 | Medium | 117 | 117 |
 | Hard | 3 | 3 |
-| **Total** | **264** | **264** |
+| **Total** | **265** | **265** |
 
-264 problem(s), 264 solution file(s) in this repository.
+265 problem(s), 265 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 246 |
+| Python | 247 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (144)</summary>
+<details><summary><b>Easy</b> (145)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -48,6 +48,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Python | [folder](Easy/0101-symmetric-tree/) |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Python | [folder](Easy/0104-maximum-depth-of-binary-tree/) |
 | 108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Python | [folder](Easy/0108-convert-sorted-array-to-binary-search-tree/) |
+| 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Python | [folder](Easy/0110-balanced-binary-tree/) |
 | 111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | Python | [folder](Easy/0111-minimum-depth-of-binary-tree/) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Python | [folder](Easy/0121-best-time-to-buy-and-sell-stock/) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Python | [folder](Easy/0125-valid-palindrome/) |

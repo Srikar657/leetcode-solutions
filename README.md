@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 146 | 146 |
+| Easy | 147 | 147 |
 | Medium | 117 | 117 |
 | Hard | 3 | 3 |
-| **Total** | **266** | **266** |
+| **Total** | **267** | **267** |
 
-266 problem(s), 266 solution file(s) in this repository.
+267 problem(s), 267 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 248 |
+| Python | 249 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (146)</summary>
+<details><summary><b>Easy</b> (147)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -79,6 +79,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Python | [folder](Easy/0387-first-unique-character-in-a-string/) |
 | 389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Python | [folder](Easy/0389-find-the-difference/) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Python | [folder](Easy/0392-is-subsequence/) |
+| 404 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | Python | [folder](Easy/0404-sum-of-left-leaves/) |
 | 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | Python | [folder](Easy/0409-longest-palindrome/) |
 | 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Python | [folder](Easy/0412-fizz-buzz/) |
 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | Python | [folder](Easy/0441-arranging-coins/) |

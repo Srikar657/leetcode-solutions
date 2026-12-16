@@ -483,6 +483,28 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1658 [Minimum Operations to Reduce X to Zero](Medium/1658-minimum-operations-to-reduce-x-to-zero/) - Medium
 - #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
 
+## Binary Tree (19)
+
+- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
+- #100 [Same Tree](Easy/0100-same-tree/) - Easy
+- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
+- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
+- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
+- #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
+- #108 [Convert Sorted Array to Binary Search Tree](Easy/0108-convert-sorted-array-to-binary-search-tree/) - Easy
+- #110 [Balanced Binary Tree](Easy/0110-balanced-binary-tree/) - Easy
+- #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
+- #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
+- #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
+- #226 [Invert Binary Tree](Easy/0226-invert-binary-tree/) - Easy
+- #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
+- #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
+- #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
+- #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
+- #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
+- #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
+- #2236 [Root Equals Sum of Children](Easy/2236-root-equals-sum-of-children/) - Easy
+
 ## Dynamic Programming (19)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -527,7 +549,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
-## Binary Tree (18)
+## Tree (19)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
@@ -541,6 +563,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
 - #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
 - #226 [Invert Binary Tree](Easy/0226-invert-binary-tree/) - Easy
+- #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
 - #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
 - #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
 - #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
@@ -590,27 +613,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
 
-## Tree (18)
-
-- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
-- #100 [Same Tree](Easy/0100-same-tree/) - Easy
-- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
-- #102 [Binary Tree Level Order Traversal](Medium/0102-binary-tree-level-order-traversal/) - Medium
-- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
-- #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
-- #108 [Convert Sorted Array to Binary Search Tree](Easy/0108-convert-sorted-array-to-binary-search-tree/) - Easy
-- #110 [Balanced Binary Tree](Easy/0110-balanced-binary-tree/) - Easy
-- #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
-- #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
-- #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
-- #226 [Invert Binary Tree](Easy/0226-invert-binary-tree/) - Easy
-- #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
-- #700 [Search in a Binary Search Tree](Easy/0700-search-in-a-binary-search-tree/) - Easy
-- #701 [Insert into a Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) - Medium
-- #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
-- #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
-- #2236 [Root Equals Sum of Children](Easy/2236-root-equals-sum-of-children/) - Easy
-
 ## Recursion (16)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
@@ -630,6 +632,22 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #779 [K-th Symbol in Grammar](Medium/0779-k-th-symbol-in-grammar/) - Medium
 - #3483 [Unique 3-Digit Even Numbers](Easy/3483-unique-3-digit-even-numbers/) - Easy
 
+## Depth-First Search (13)
+
+- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
+- #100 [Same Tree](Easy/0100-same-tree/) - Easy
+- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
+- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
+- #110 [Balanced Binary Tree](Easy/0110-balanced-binary-tree/) - Easy
+- #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
+- #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
+- #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
+- #226 [Invert Binary Tree](Easy/0226-invert-binary-tree/) - Easy
+- #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
+- #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
+- #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
+- #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
+
 ## Counting (12)
 
 - #169 [Majority Element](Easy/0169-majority-element/) - Easy
@@ -644,21 +662,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2442 [Count Number of Distinct Integers After Reverse Operations](Medium/2442-count-number-of-distinct-integers-after-reverse-operations/) - Medium
 - #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
-
-## Depth-First Search (12)
-
-- #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
-- #100 [Same Tree](Easy/0100-same-tree/) - Easy
-- #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
-- #104 [Maximum Depth of Binary Tree](Easy/0104-maximum-depth-of-binary-tree/) - Easy
-- #110 [Balanced Binary Tree](Easy/0110-balanced-binary-tree/) - Easy
-- #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
-- #144 [Binary Tree Preorder Traversal](Easy/0144-binary-tree-preorder-traversal/) - Easy
-- #145 [Binary Tree Postorder Traversal](Easy/0145-binary-tree-postorder-traversal/) - Easy
-- #226 [Invert Binary Tree](Easy/0226-invert-binary-tree/) - Easy
-- #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
-- #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
-- #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 
 ## Prefix Sum (12)
 
@@ -690,7 +693,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2958 [Length of Longest Subarray With at Most K Frequency](Medium/2958-length-of-longest-subarray-with-at-most-k-frequency/) - Medium
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
-## Breadth-First Search (9)
+## Breadth-First Search (10)
 
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
 - #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
@@ -699,6 +702,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #107 [Binary Tree Level Order Traversal II](Medium/0107-binary-tree-level-order-traversal-ii/) - Medium
 - #111 [Minimum Depth of Binary Tree](Easy/0111-minimum-depth-of-binary-tree/) - Easy
 - #226 [Invert Binary Tree](Easy/0226-invert-binary-tree/) - Easy
+- #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
 - #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 

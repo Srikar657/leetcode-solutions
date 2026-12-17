@@ -10,7 +10,6 @@ class Solution(object):
             graph[u1]+=1
             graph[v1]+=1
         maxs=graph[1]
-        print(graph)
         for i in range(1,len(graph)):
             if graph[i]>=maxs:
                 maxs=graph[i]

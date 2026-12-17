@@ -840,6 +840,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1025 [Divisor Game](Easy/1025-divisor-game/) - Easy
 - #1927 [Sum Game](Medium/1927-sum-game/) - Medium
 
+## Graph Theory (2)
+
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
+
 ## Memoization (2)
 
 - #70 [Climbing Stairs](Easy/0070-climbing-stairs/) - Easy
@@ -879,10 +884,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Geometry (1)
 
 - #836 [Rectangle Overlap](Easy/0836-rectangle-overlap/) - Easy
-
-## Graph Theory (1)
-
-- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
 ## Greatest Common Divisor (1)
 

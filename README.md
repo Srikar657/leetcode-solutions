@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 147 | 147 |
+| Easy | 148 | 148 |
 | Medium | 118 | 118 |
 | Hard | 3 | 3 |
-| **Total** | **268** | **268** |
+| **Total** | **269** | **269** |
 
-268 problem(s), 268 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-16).
+269 problem(s), 269 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-17).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 250 |
+| Python | 251 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (147)</summary>
+<details><summary><b>Easy</b> (148)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -125,6 +125,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | Python | [folder](Easy/1614-maximum-nesting-depth-of-the-parentheses/) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Python | [folder](Easy/1732-find-the-highest-altitude/) |
 | 1752 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | C | [folder](Easy/1752-check-if-array-is-sorted-and-rotated/) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Python | [folder](Easy/1791-find-center-of-star-graph/) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Python | [folder](Easy/1844-replace-all-digits-with-characters/) |
 | 1869 | [Longer Contiguous Segments of Ones than Zeros](https://leetcode.com/problems/longer-contiguous-segments-of-ones-than-zeros/) | Python | [folder](Easy/1869-longer-contiguous-segments-of-ones-than-zeros/) |
 | 1876 | [Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/) | Python | [folder](Easy/1876-substrings-of-size-three-with-distinct-characters/) |

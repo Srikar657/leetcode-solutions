@@ -7,18 +7,18 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 152 | 152 |
-| Medium | 118 | 118 |
+| Medium | 119 | 119 |
 | Hard | 3 | 3 |
-| **Total** | **273** | **273** |
+| **Total** | **274** | **274** |
 
-273 problem(s), 273 solution file(s) in this repository.
+274 problem(s), 274 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 255 |
+| Python | 256 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -185,7 +185,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (118)</summary>
+<details><summary><b>Medium</b> (119)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -277,6 +277,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1441 | [Build an Array With Stack Operations](https://leetcode.com/problems/build-an-array-with-stack-operations/) | Python | [folder](Medium/1441-build-an-array-with-stack-operations/) |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | Python | [folder](Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | Python | [folder](Medium/1541-minimum-insertions-to-balance-a-parentheses-string/) |
+| 1557 | [Minimum Number of Vertices to Reach All Nodes](https://leetcode.com/problems/minimum-number-of-vertices-to-reach-all-nodes/) | Python | [folder](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) |
 | 1658 | [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) | Python | [folder](Medium/1658-minimum-operations-to-reduce-x-to-zero/) |
 | 1807 | [Evaluate the Bracket Pairs of a String](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) | Python | [folder](Medium/1807-evaluate-the-bracket-pairs-of-a-string/) |
 | 1833 | [Maximum Ice Cream Bars](https://leetcode.com/problems/maximum-ice-cream-bars/) | Python | [folder](Medium/1833-maximum-ice-cream-bars/) |

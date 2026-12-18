@@ -7,18 +7,18 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 152 | 152 |
-| Medium | 120 | 120 |
+| Medium | 121 | 121 |
 | Hard | 3 | 3 |
-| **Total** | **275** | **275** |
+| **Total** | **276** | **276** |
 
-275 problem(s), 275 solution file(s) in this repository.
+276 problem(s), 276 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 257 |
+| Python | 258 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -185,7 +185,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (120)</summary>
+<details><summary><b>Medium</b> (121)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -256,6 +256,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Python | [folder](Medium/0451-sort-characters-by-frequency/) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | Python | [folder](Medium/0462-minimum-moves-to-equal-array-elements-ii/) |
 | 516 | [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/) | Python | [folder](Medium/0516-longest-palindromic-subsequence/) |
+| 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Python | [folder](Medium/0547-number-of-provinces/) |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Python | [folder](Medium/0560-subarray-sum-equals-k/) |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Python | [folder](Medium/0647-palindromic-substrings/) |
 | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Python | [folder](Medium/0678-valid-parenthesis-string/) |

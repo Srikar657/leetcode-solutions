@@ -791,19 +791,20 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1833 [Maximum Ice Cream Bars](Medium/1833-maximum-ice-cream-bars/) - Medium
 - #3517 [Smallest Palindromic Rearrangement I](Medium/3517-smallest-palindromic-rearrangement-i/) - Medium
 
+## Graph Theory (5)
+
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
+- #1557 [Minimum Number of Vertices to Reach All Nodes](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) - Medium
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
+
 ## Backtracking (4)
 
 - #39 [Combination Sum](Medium/0039-combination-sum/) - Medium
 - #46 [Permutations](Medium/0046-permutations/) - Medium
 - #78 [Subsets](Medium/0078-subsets/) - Medium
 - #89 [Gray Code](Medium/0089-gray-code/) - Medium
-
-## Graph Theory (4)
-
-- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
-- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
-- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
 ## Bucket Sort (3)
 
@@ -887,6 +888,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Brainteaser (1)
 
 - #1025 [Divisor Game](Easy/1025-divisor-game/) - Easy
+
+## Directed Acyclic Graph (1)
+
+- #1557 [Minimum Number of Vertices to Reach All Nodes](Medium/1557-minimum-number-of-vertices-to-reach-all-nodes/) - Medium
 
 ## Euclidean Algorithm (1)
 

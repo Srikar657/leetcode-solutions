@@ -634,7 +634,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #779 [K-th Symbol in Grammar](Medium/0779-k-th-symbol-in-grammar/) - Medium
 - #3483 [Unique 3-Digit Even Numbers](Easy/3483-unique-3-digit-even-numbers/) - Easy
 
-## Depth-First Search (14)
+## Depth-First Search (15)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
 - #98 [Validate Binary Search Tree](Medium/0098-validate-binary-search-tree/) - Medium
@@ -650,6 +650,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
 - #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Counting (12)
 
@@ -696,7 +697,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2958 [Length of Longest Subarray With at Most K Frequency](Medium/2958-length-of-longest-subarray-with-at-most-k-frequency/) - Medium
 - #3364 [Minimum Positive Sum Subarray ](Easy/3364-minimum-positive-sum-subarray/) - Easy
 
-## Breadth-First Search (10)
+## Breadth-First Search (11)
 
 - #100 [Same Tree](Easy/0100-same-tree/) - Easy
 - #101 [Symmetric Tree](Easy/0101-symmetric-tree/) - Easy
@@ -708,6 +709,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #404 [Sum of Left Leaves](Easy/0404-sum-of-left-leaves/) - Easy
 - #617 [Merge Two Binary Trees](Easy/0617-merge-two-binary-trees/) - Easy
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Bracket Sequences (8)
 
@@ -807,6 +809,12 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
 
+## Graph Theory (3)
+
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
+
 ## Number Theory (3)
 
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
@@ -839,11 +847,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
 - #1025 [Divisor Game](Easy/1025-divisor-game/) - Easy
 - #1927 [Sum Game](Medium/1927-sum-game/) - Medium
-
-## Graph Theory (2)
-
-- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
-- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
 ## Memoization (2)
 
@@ -928,6 +931,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Trie (1)
 
 - #14 [Longest Common Prefix](Easy/0014-longest-common-prefix/) - Easy
+
+## Union-Find (1)
+
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
 
 ## Z Algorithm (1)
 

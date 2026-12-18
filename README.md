@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 149 | 149 |
+| Easy | 150 | 150 |
 | Medium | 118 | 118 |
 | Hard | 3 | 3 |
-| **Total** | **270** | **270** |
+| **Total** | **271** | **271** |
 
-270 problem(s), 270 solution file(s) in this repository.
+271 problem(s), 271 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 252 |
+| Python | 253 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (149)</summary>
+<details><summary><b>Easy</b> (150)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -102,6 +102,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 938 | [Range Sum of BST](https://leetcode.com/problems/range-sum-of-bst/) | Python | [folder](Easy/0938-range-sum-of-bst/) |
 | 965 | [Univalued Binary Tree](https://leetcode.com/problems/univalued-binary-tree/) | Python | [folder](Easy/0965-univalued-binary-tree/) |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Python | [folder](Easy/0977-squares-of-a-sorted-array/) |
+| 997 | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) | Python | [folder](Easy/0997-find-the-town-judge/) |
 | 1021 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses/) | Python | [folder](Easy/1021-remove-outermost-parentheses/) |
 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | Python | [folder](Easy/1025-divisor-game/) |
 | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Python | [folder](Easy/1046-last-stone-weight/) |

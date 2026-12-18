@@ -2,7 +2,7 @@
 
 Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 
-## Array (121)
+## Array (122)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
@@ -69,6 +69,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #881 [Boats to Save People](Medium/0881-boats-to-save-people/) - Medium
 - #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
 - #977 [Squares of a Sorted Array](Easy/0977-squares-of-a-sorted-array/) - Easy
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
 - #1046 [Last Stone Weight](Easy/1046-last-stone-weight/) - Easy
 - #1051 [Height Checker](Easy/1051-height-checker/) - Easy
 - #1200 [Minimum Absolute Difference](Easy/1200-minimum-absolute-difference/) - Easy
@@ -262,7 +263,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## Hash Table (43)
+## Hash Table (44)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -286,6 +287,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #451 [Sort Characters By Frequency](Medium/0451-sort-characters-by-frequency/) - Medium
 - #496 [Next Greater Element I](Easy/0496-next-greater-element-i/) - Easy
 - #560 [Subarray Sum Equals K](Medium/0560-subarray-sum-equals-k/) - Medium
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
 - #1189 [Maximum Number of Balloons](Easy/1189-maximum-number-of-balloons/) - Easy
 - #1331 [Rank Transform of an Array](Easy/1331-rank-transform-of-an-array/) - Easy
 - #1358 [Number of Substrings Containing All Three Characters](Medium/1358-number-of-substrings-containing-all-three-characters/) - Medium
@@ -791,6 +793,13 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #78 [Subsets](Medium/0078-subsets/) - Medium
 - #89 [Gray Code](Medium/0089-gray-code/) - Medium
 
+## Graph Theory (4)
+
+- #997 [Find the Town Judge](Easy/0997-find-the-town-judge/) - Easy
+- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
+- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
+- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
+
 ## Bucket Sort (3)
 
 - #164 [Maximum Gap](Medium/0164-maximum-gap/) - Medium
@@ -808,12 +817,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #141 [Linked List Cycle](Easy/0141-linked-list-cycle/) - Easy
 - #142 [Linked List Cycle II](Medium/0142-linked-list-cycle-ii/) - Medium
 - #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
-
-## Graph Theory (3)
-
-- #1791 [Find Center of Star Graph](Easy/1791-find-center-of-star-graph/) - Easy
-- #1971 [Find if Path Exists in Graph](Easy/1971-find-if-path-exists-in-graph/) - Easy
-- #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
 ## Number Theory (3)
 

@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 148 | 148 |
+| Easy | 149 | 149 |
 | Medium | 118 | 118 |
 | Hard | 3 | 3 |
-| **Total** | **269** | **269** |
+| **Total** | **270** | **270** |
 
-269 problem(s), 269 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-17).
+270 problem(s), 270 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 251 |
+| Python | 252 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (148)</summary>
+<details><summary><b>Easy</b> (149)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -131,6 +131,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1876 | [Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/) | Python | [folder](Easy/1876-substrings-of-size-three-with-distinct-characters/) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Python | [folder](Easy/1929-concatenation-of-array/) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Python | [folder](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) |
+| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Python | [folder](Easy/1971-find-if-path-exists-in-graph/) |
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Python | [folder](Easy/1979-find-greatest-common-divisor-of-array/) |
 | 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Python | [folder](Easy/2073-time-needed-to-buy-tickets/) |
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | Python | [folder](Easy/2089-find-target-indices-after-sorting-array/) |

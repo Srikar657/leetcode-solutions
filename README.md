@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 152 | 152 |
+| Easy | 153 | 153 |
 | Medium | 121 | 121 |
 | Hard | 3 | 3 |
-| **Total** | **276** | **276** |
+| **Total** | **277** | **277** |
 
-276 problem(s), 276 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-18).
+277 problem(s), 277 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-19).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 258 |
+| Python | 259 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (152)</summary>
+<details><summary><b>Easy</b> (153)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -132,6 +132,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1869 | [Longer Contiguous Segments of Ones than Zeros](https://leetcode.com/problems/longer-contiguous-segments-of-ones-than-zeros/) | Python | [folder](Easy/1869-longer-contiguous-segments-of-ones-than-zeros/) |
 | 1876 | [Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/) | Python | [folder](Easy/1876-substrings-of-size-three-with-distinct-characters/) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Python | [folder](Easy/1929-concatenation-of-array/) |
+| 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Python | [folder](Easy/1961-check-if-string-is-a-prefix-of-array/) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Python | [folder](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Python | [folder](Easy/1971-find-if-path-exists-in-graph/) |
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Python | [folder](Easy/1979-find-greatest-common-divisor-of-array/) |

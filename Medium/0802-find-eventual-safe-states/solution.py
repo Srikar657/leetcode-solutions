@@ -5,25 +5,22 @@ class Solution(object):
         :rtype: List[int]
         """
         n=len(graph)
-        d={i:0 for i in range(n)}
-        gr={i:[] for i in range(n)}
-        for i in range(n):
-            k=graph[i]
-            for j in range(len(k)):
-                gr[k[j]].append(i)
-                d[i]+=1
+        d={u:0 for u in range(n)}  # 0:1
+        rev={u:[] for u in range(n)}  #  1:[0]
+        for u in range(n): #0
+            for v in graph[u]:  #1
+                d[u]+=1   #d[0]
+                rev[v].append(u)
         q=[]
-        ans=[]
         for i in d:
             if d[i]==0:
                 q.append(i)
+        ans=[]
         while q:
-            data=q.pop(0)
-            for i in gr[data]:
+            data=q.pop(0)  #5
+            ans.append(data)
+            for i in rev[data]:
                 d[i]-=1
                 if d[i]==0:
                     q.append(i)
-        for i in d:
-            if d[i]==0:
-                ans.append(i)
-        return ans
+        return sorted(ans)

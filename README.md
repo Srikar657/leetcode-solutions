@@ -7,18 +7,18 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 153 | 153 |
-| Medium | 123 | 123 |
+| Medium | 124 | 124 |
 | Hard | 3 | 3 |
-| **Total** | **279** | **279** |
+| **Total** | **280** | **280** |
 
-279 problem(s), 279 solution file(s) in this repository.
+280 problem(s), 280 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-21).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 261 |
+| Python | 262 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -186,7 +186,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (123)</summary>
+<details><summary><b>Medium</b> (124)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -267,6 +267,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Python | [folder](Medium/0707-design-linked-list/) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Python | [folder](Medium/0739-daily-temperatures/) |
 | 779 | [K-th Symbol in Grammar](https://leetcode.com/problems/k-th-symbol-in-grammar/) | Python | [folder](Medium/0779-k-th-symbol-in-grammar/) |
+| 802 | [Find Eventual Safe States](https://leetcode.com/problems/find-eventual-safe-states/) | Python | [folder](Medium/0802-find-eventual-safe-states/) |
 | 841 | [Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/) | Python | [folder](Medium/0841-keys-and-rooms/) |
 | 856 | [Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | Python | [folder](Medium/0856-score-of-parentheses/) |
 | 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Python | [folder](Medium/0875-koko-eating-bananas/) |

@@ -130,7 +130,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 - #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
-## String (79)
+## String (80)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -206,6 +206,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3498 [Reverse Degree of a String](Easy/3498-reverse-degree-of-a-string/) - Easy
 - #3499 [Maximize Active Section with Trade I](Medium/3499-maximize-active-section-with-trade-i/) - Medium
 - #3517 [Smallest Palindromic Rearrangement I](Medium/3517-smallest-palindromic-rearrangement-i/) - Medium
+- #3545 [Minimum Deletions for At Most K Distinct Characters](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) - Easy
 - #3561 [Resulting String After Adjacent Removals](Medium/3561-resulting-string-after-adjacent-removals/) - Medium
 - #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
@@ -268,7 +269,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 
-## Hash Table (45)
+## Hash Table (46)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -312,11 +313,12 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3121 [Count the Number of Special Characters II](Medium/3121-count-the-number-of-special-characters-ii/) - Medium
 - #3471 [Find the Largest Almost Missing Integer](Easy/3471-find-the-largest-almost-missing-integer/) - Easy
 - #3483 [Unique 3-Digit Even Numbers](Easy/3483-unique-3-digit-even-numbers/) - Easy
+- #3545 [Minimum Deletions for At Most K Distinct Characters](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) - Easy
 - #3718 [Smallest Missing Multiple of K](Easy/3718-smallest-missing-multiple-of-k/) - Easy
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
-## Sorting (43)
+## Sorting (44)
 
 - #49 [Group Anagrams](Medium/0049-group-anagrams/) - Medium
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
@@ -359,6 +361,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3075 [Maximize Happiness of Selected Children](Medium/3075-maximize-happiness-of-selected-children/) - Medium
 - #3517 [Smallest Palindromic Rearrangement I](Medium/3517-smallest-palindromic-rearrangement-i/) - Medium
 - #3536 [Maximum Product of Two Digits](Easy/3536-maximum-product-of-two-digits/) - Easy
+- #3545 [Minimum Deletions for At Most K Distinct Characters](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) - Easy
 - #3727 [Maximum Alternating Sum of Squares](Medium/3727-maximum-alternating-sum-of-squares/) - Medium
 - #3731 [Find Missing Elements](Easy/3731-find-missing-elements/) - Easy
 
@@ -439,7 +442,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 - #3561 [Resulting String After Adjacent Removals](Medium/3561-resulting-string-after-adjacent-removals/) - Medium
 
-## Greedy (27)
+## Greedy (28)
 
 - #11 [Container With Most Water](Medium/0011-container-with-most-water/) - Medium
 - #45 [Jump Game II](Medium/0045-jump-game-ii/) - Medium
@@ -466,6 +469,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
 - #3074 [Apple Redistribution into Boxes](Easy/3074-apple-redistribution-into-boxes/) - Easy
 - #3075 [Maximize Happiness of Selected Children](Medium/3075-maximize-happiness-of-selected-children/) - Medium
+- #3545 [Minimum Deletions for At Most K Distinct Characters](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) - Easy
 - #3723 [Maximize Sum of Squares of Digits](Medium/3723-maximize-sum-of-squares-of-digits/) - Medium
 - #3727 [Maximum Alternating Sum of Squares](Medium/3727-maximum-alternating-sum-of-squares/) - Medium
 
@@ -689,7 +693,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #779 [K-th Symbol in Grammar](Medium/0779-k-th-symbol-in-grammar/) - Medium
 - #3483 [Unique 3-Digit Even Numbers](Easy/3483-unique-3-digit-even-numbers/) - Easy
 
-## Counting (12)
+## Counting (13)
 
 - #169 [Majority Element](Easy/0169-majority-element/) - Easy
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium
@@ -702,6 +706,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2404 [Most Frequent Even Element](Easy/2404-most-frequent-even-element/) - Easy
 - #2442 [Count Number of Distinct Integers After Reverse Operations](Medium/2442-count-number-of-distinct-integers-after-reverse-operations/) - Medium
 - #3016 [Minimum Number of Pushes to Type Word II](Medium/3016-minimum-number-of-pushes-to-type-word-ii/) - Medium
+- #3545 [Minimum Deletions for At Most K Distinct Characters](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) - Easy
 - #3737 [Count Subarrays With Majority Element I](Medium/3737-count-subarrays-with-majority-element-i/) - Medium
 
 ## Prefix Sum (12)

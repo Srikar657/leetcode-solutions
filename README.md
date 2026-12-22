@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 154 | 154 |
+| Easy | 155 | 155 |
 | Medium | 124 | 124 |
 | Hard | 3 | 3 |
-| **Total** | **281** | **281** |
+| **Total** | **282** | **282** |
 
-281 problem(s), 281 solution file(s) in this repository.
+282 problem(s), 282 solution file(s) in this repository.
 Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-22).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 263 |
+| Python | 264 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (154)</summary>
+<details><summary><b>Easy</b> (155)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -169,6 +169,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3483 | [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) | Python | [folder](Easy/3483-unique-3-digit-even-numbers/) |
 | 3498 | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | Python | [folder](Easy/3498-reverse-degree-of-a-string/) |
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits/) | Python | [folder](Easy/3536-maximum-product-of-two-digits/) |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Python | [folder](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/) |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | Python | [folder](Easy/3550-smallest-index-with-digit-sum-equal-to-index/) |
 | 3622 | [Check Divisibility by Digit Sum and Product](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/) | Python | [folder](Easy/3622-check-divisibility-by-digit-sum-and-product/) |
 | 3658 | [GCD of Odd and Even Sums](https://leetcode.com/problems/gcd-of-odd-and-even-sums/) | Python | [folder](Easy/3658-gcd-of-odd-and-even-sums/) |

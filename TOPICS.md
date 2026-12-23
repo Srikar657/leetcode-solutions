@@ -568,6 +568,28 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1658 [Minimum Operations to Reduce X to Zero](Medium/1658-minimum-operations-to-reduce-x-to-zero/) - Medium
 - #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
 
+## Bit Manipulation (19)
+
+- #78 [Subsets](Medium/0078-subsets/) - Medium
+- #89 [Gray Code](Medium/0089-gray-code/) - Medium
+- #136 [Single Number](Easy/0136-single-number/) - Easy
+- #137 [Single Number II](Medium/0137-single-number-ii/) - Medium
+- #190 [Reverse Bits](Easy/0190-reverse-bits/) - Easy
+- #191 [Number of 1 Bits](Easy/0191-number-of-1-bits/) - Easy
+- #201 [Bitwise AND of Numbers Range](Medium/0201-bitwise-and-of-numbers-range/) - Medium
+- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
+- #260 [Single Number III](Medium/0260-single-number-iii/) - Medium
+- #268 [Missing Number](Easy/0268-missing-number/) - Easy
+- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
+- #318 [Maximum Product of Word Lengths](Medium/0318-maximum-product-of-word-lengths/) - Medium
+- #342 [Power of Four](Easy/0342-power-of-four/) - Easy
+- #371 [Sum of Two Integers](Medium/0371-sum-of-two-integers/) - Medium
+- #389 [Find the Difference](Easy/0389-find-the-difference/) - Easy
+- #779 [K-th Symbol in Grammar](Medium/0779-k-th-symbol-in-grammar/) - Medium
+- #1342 [Number of Steps to Reduce a Number to Zero](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/) - Easy
+- #2657 [Find the Prefix Common Array of Two Arrays](Medium/2657-find-the-prefix-common-array-of-two-arrays/) - Medium
+- #3314 [Construct the Minimum Bitwise Array I](Easy/3314-construct-the-minimum-bitwise-array-i/) - Easy
+
 ## Dynamic Programming (19)
 
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -611,27 +633,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #876 [Middle of the Linked List](Easy/0876-middle-of-the-linked-list/) - Easy
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
-
-## Bit Manipulation (18)
-
-- #78 [Subsets](Medium/0078-subsets/) - Medium
-- #89 [Gray Code](Medium/0089-gray-code/) - Medium
-- #136 [Single Number](Easy/0136-single-number/) - Easy
-- #137 [Single Number II](Medium/0137-single-number-ii/) - Medium
-- #191 [Number of 1 Bits](Easy/0191-number-of-1-bits/) - Easy
-- #201 [Bitwise AND of Numbers Range](Medium/0201-bitwise-and-of-numbers-range/) - Medium
-- #231 [Power of Two](Easy/0231-power-of-two/) - Easy
-- #260 [Single Number III](Medium/0260-single-number-iii/) - Medium
-- #268 [Missing Number](Easy/0268-missing-number/) - Easy
-- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
-- #318 [Maximum Product of Word Lengths](Medium/0318-maximum-product-of-word-lengths/) - Medium
-- #342 [Power of Four](Easy/0342-power-of-four/) - Easy
-- #371 [Sum of Two Integers](Medium/0371-sum-of-two-integers/) - Medium
-- #389 [Find the Difference](Easy/0389-find-the-difference/) - Easy
-- #779 [K-th Symbol in Grammar](Medium/0779-k-th-symbol-in-grammar/) - Medium
-- #1342 [Number of Steps to Reduce a Number to Zero](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/) - Easy
-- #2657 [Find the Prefix Common Array of Two Arrays](Medium/2657-find-the-prefix-common-array-of-two-arrays/) - Medium
-- #3314 [Construct the Minimum Bitwise Array I](Easy/3314-construct-the-minimum-bitwise-array-i/) - Easy
 
 ## Simulation (18)
 
@@ -763,11 +764,12 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1541 [Minimum Insertions to Balance a Parentheses String](Medium/1541-minimum-insertions-to-balance-a-parentheses-string/) - Medium
 - #1614 [Maximum Nesting Depth of the Parentheses](Easy/1614-maximum-nesting-depth-of-the-parentheses/) - Easy
 
-## Divide and Conquer (7)
+## Divide and Conquer (8)
 
 - #53 [Maximum Subarray](Medium/0053-maximum-subarray/) - Medium
 - #108 [Convert Sorted Array to Binary Search Tree](Easy/0108-convert-sorted-array-to-binary-search-tree/) - Easy
 - #169 [Majority Element](Easy/0169-majority-element/) - Easy
+- #190 [Reverse Bits](Easy/0190-reverse-bits/) - Easy
 - #191 [Number of 1 Bits](Easy/0191-number-of-1-bits/) - Easy
 - #215 [Kth Largest Element in an Array](Medium/0215-kth-largest-element-in-an-array/) - Medium
 - #347 [Top K Frequent Elements](Medium/0347-top-k-frequent-elements/) - Medium

@@ -213,7 +213,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 - #3884 [First Matching Character From Both Ends](Easy/3884-first-matching-character-from-both-ends/) - Easy
 
-## Math (53)
+## Math (54)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #7 [Reverse Integer](Medium/0007-reverse-integer/) - Medium
@@ -232,6 +232,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #231 [Power of Two](Easy/0231-power-of-two/) - Easy
 - #258 [Add Digits](Easy/0258-add-digits/) - Easy
 - #268 [Missing Number](Easy/0268-missing-number/) - Easy
+- #319 [Bulb Switcher](Medium/0319-bulb-switcher/) - Medium
 - #326 [Power of Three](Easy/0326-power-of-three/) - Easy
 - #342 [Power of Four](Easy/0342-power-of-four/) - Easy
 - #371 [Sum of Two Integers](Medium/0371-sum-of-two-integers/) - Medium
@@ -882,6 +883,11 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #406 [Queue Reconstruction by Height](Medium/0406-queue-reconstruction-by-height/) - Medium
 - #2913 [Subarrays Distinct Element Sum of Squares I](Easy/2913-subarrays-distinct-element-sum-of-squares-i/) - Easy
 
+## Brainteaser (2)
+
+- #319 [Bulb Switcher](Medium/0319-bulb-switcher/) - Medium
+- #1025 [Divisor Game](Easy/1025-divisor-game/) - Easy
+
 ## Bubble Sort (2)
 
 - #75 [Sort Colors](Medium/0075-sort-colors/) - Medium
@@ -929,10 +935,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Boyer–Moore String-Search Algorithm (1)
 
 - #28 [Find the Index of the First Occurrence in a String](Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) - Easy
-
-## Brainteaser (1)
-
-- #1025 [Divisor Game](Easy/1025-divisor-game/) - Easy
 
 ## Euclidean Algorithm (1)
 

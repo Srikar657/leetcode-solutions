@@ -7,18 +7,18 @@
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
 | Easy | 156 | 156 |
-| Medium | 125 | 125 |
+| Medium | 126 | 126 |
 | Hard | 3 | 3 |
-| **Total** | **284** | **284** |
+| **Total** | **285** | **285** |
 
-284 problem(s), 284 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-24).
+285 problem(s), 285 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-25).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 266 |
+| Python | 267 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -189,7 +189,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 </details>
 
-<details><summary><b>Medium</b> (125)</summary>
+<details><summary><b>Medium</b> (126)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -211,6 +211,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Python | [folder](Medium/0050-powx-n/) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Python | [folder](Medium/0053-maximum-subarray/) |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Python | [folder](Medium/0055-jump-game/) |
+| 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Python | [folder](Medium/0061-rotate-list/) |
 | 71 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Python | [folder](Medium/0071-simplify-path/) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Python | [folder](Medium/0074-search-a-2d-matrix/) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Python | [folder](Medium/0075-sort-colors/) |

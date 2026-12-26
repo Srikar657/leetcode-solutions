@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 156 | 156 |
+| Easy | 157 | 157 |
 | Medium | 126 | 126 |
 | Hard | 3 | 3 |
-| **Total** | **285** | **285** |
+| **Total** | **286** | **286** |
 
-285 problem(s), 285 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-25).
+286 problem(s), 286 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-26).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 267 |
+| Python | 268 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (156)</summary>
+<details><summary><b>Easy</b> (157)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -179,6 +179,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | Python | [folder](Easy/3736-minimum-moves-to-equal-array-elements-iii/) |
 | 3754 | [Concatenate Non-Zero Digits and Multiply by Sum I](https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i/) | Python | [folder](Easy/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) |
 | 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | Python | [folder](Easy/3838-weighted-word-mapping/) |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Python | [folder](Easy/3842-toggle-light-bulbs/) |
 | 3856 | [Trim Trailing Vowels](https://leetcode.com/problems/trim-trailing-vowels/) | Python | [folder](Easy/3856-trim-trailing-vowels/) |
 | 3870 | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | Python | [folder](Easy/3870-count-commas-in-range/) |
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | Python | [folder](Easy/3875-construct-uniform-parity-array-i/) |

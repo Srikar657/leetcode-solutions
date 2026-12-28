@@ -131,7 +131,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 - #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
-## String (80)
+## String (81)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -213,8 +213,9 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
 - #3856 [Trim Trailing Vowels](Easy/3856-trim-trailing-vowels/) - Easy
 - #3884 [First Matching Character From Both Ends](Easy/3884-first-matching-character-from-both-ends/) - Easy
+- #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
 
-## Math (54)
+## Math (55)
 
 - #2 [Add Two Numbers](Medium/0002-add-two-numbers/) - Medium
 - #7 [Reverse Integer](Medium/0007-reverse-integer/) - Medium
@@ -270,6 +271,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3870 [Count Commas in Range](Easy/3870-count-commas-in-range/) - Easy
 - #3871 [Count Commas in Range II](Medium/3871-count-commas-in-range-ii/) - Medium
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
+- #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
 
 ## Hash Table (47)
 
@@ -596,6 +598,29 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2095 [Delete the Middle Node of a Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) - Medium
 - #2130 [Maximum Twin Sum of a Linked List](Medium/2130-maximum-twin-sum-of-a-linked-list/) - Medium
 
+## Simulation (20)
+
+- #258 [Add Digits](Easy/0258-add-digits/) - Easy
+- #412 [Fizz Buzz](Easy/0412-fizz-buzz/) - Easy
+- #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
+- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
+- #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
+- #1260 [Shift 2D Grid](Easy/1260-shift-2d-grid/) - Easy
+- #1441 [Build an Array With Stack Operations](Medium/1441-build-an-array-with-stack-operations/) - Medium
+- #1910 [Remove All Occurrences of a Substring](Medium/1910-remove-all-occurrences-of-a-substring/) - Medium
+- #1929 [Concatenation of Array](Easy/1929-concatenation-of-array/) - Easy
+- #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
+- #2161 [Partition Array According to Given Pivot](Medium/2161-partition-array-according-to-given-pivot/) - Medium
+- #2243 [Calculate Digit Sum of a String](Easy/2243-calculate-digit-sum-of-a-string/) - Easy
+- #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
+- #3360 [Stone Removal Game](Easy/3360-stone-removal-game/) - Easy
+- #3498 [Reverse Degree of a String](Easy/3498-reverse-degree-of-a-string/) - Easy
+- #3561 [Resulting String After Adjacent Removals](Medium/3561-resulting-string-after-adjacent-removals/) - Medium
+- #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
+- #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
+- #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
+- #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
+
 ## Bit Manipulation (19)
 
 - #78 [Subsets](Medium/0078-subsets/) - Medium
@@ -639,28 +664,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #2957 [Remove Adjacent Almost-Equal Characters](Medium/2957-remove-adjacent-almost-equal-characters/) - Medium
 - #3693 [Climbing Stairs II](Medium/3693-climbing-stairs-ii/) - Medium
 - #3751 [Total Waviness of Numbers in Range I](Medium/3751-total-waviness-of-numbers-in-range-i/) - Medium
-
-## Simulation (19)
-
-- #258 [Add Digits](Easy/0258-add-digits/) - Easy
-- #412 [Fizz Buzz](Easy/0412-fizz-buzz/) - Easy
-- #682 [Baseball Game](Easy/0682-baseball-game/) - Easy
-- #844 [Backspace String Compare](Easy/0844-backspace-string-compare/) - Easy
-- #946 [Validate Stack Sequences](Medium/0946-validate-stack-sequences/) - Medium
-- #1260 [Shift 2D Grid](Easy/1260-shift-2d-grid/) - Easy
-- #1441 [Build an Array With Stack Operations](Medium/1441-build-an-array-with-stack-operations/) - Medium
-- #1910 [Remove All Occurrences of a Substring](Medium/1910-remove-all-occurrences-of-a-substring/) - Medium
-- #1929 [Concatenation of Array](Easy/1929-concatenation-of-array/) - Easy
-- #2073 [Time Needed to Buy Tickets](Easy/2073-time-needed-to-buy-tickets/) - Easy
-- #2161 [Partition Array According to Given Pivot](Medium/2161-partition-array-according-to-given-pivot/) - Medium
-- #2243 [Calculate Digit Sum of a String](Easy/2243-calculate-digit-sum-of-a-string/) - Easy
-- #3069 [Distribute Elements Into Two Arrays I](Easy/3069-distribute-elements-into-two-arrays-i/) - Easy
-- #3360 [Stone Removal Game](Easy/3360-stone-removal-game/) - Easy
-- #3498 [Reverse Degree of a String](Easy/3498-reverse-degree-of-a-string/) - Easy
-- #3561 [Resulting String After Adjacent Removals](Medium/3561-resulting-string-after-adjacent-removals/) - Medium
-- #3612 [Process String with Special Operations I](Medium/3612-process-string-with-special-operations-i/) - Medium
-- #3838 [Weighted Word Mapping](Easy/3838-weighted-word-mapping/) - Easy
-- #3842 [Toggle Light Bulbs](Easy/3842-toggle-light-bulbs/) - Easy
 
 ## Breadth-First Search (17)
 

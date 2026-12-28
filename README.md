@@ -6,19 +6,19 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 157 | 157 |
+| Easy | 158 | 158 |
 | Medium | 126 | 126 |
 | Hard | 3 | 3 |
-| **Total** | **286** | **286** |
+| **Total** | **287** | **287** |
 
-286 problem(s), 286 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-26).
+287 problem(s), 287 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-28).
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 268 |
+| Python | 269 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +26,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (157)</summary>
+<details><summary><b>Easy</b> (158)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -184,6 +184,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 3870 | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | Python | [folder](Easy/3870-count-commas-in-range/) |
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | Python | [folder](Easy/3875-construct-uniform-parity-array-i/) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Python | [folder](Easy/3884-first-matching-character-from-both-ends/) |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Python | [folder](Easy/3894-traffic-signal-color/) |
 | 3898 | [Find the Degree of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex/) | Python | [folder](Easy/3898-find-the-degree-of-each-vertex/) |
 | 3963 | [Create Grid With Exactly One Path](https://leetcode.com/problems/create-grid-with-exactly-one-path/) | Python | [folder](Easy/3963-create-grid-with-exactly-one-path/) |
 | 4070 | [Minimum Rotations to Dial a Number I](https://leetcode.com/problems/minimum-rotations-to-dial-a-number-i/) | Python | [folder](Easy/4070-minimum-rotations-to-dial-a-number-i/) |

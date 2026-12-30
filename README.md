@@ -6,19 +6,20 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 158 | 158 |
-| Medium | 126 | 126 |
+| Easy | 159 | 159 |
+| Medium | 126 | 127 |
 | Hard | 3 | 3 |
-| **Total** | **287** | **287** |
+| **Total** | **288** | **289** |
 
-287 problem(s), 287 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-28).
+288 problem(s), 288 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-30).
+> 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 269 |
+| Python | 270 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -26,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (158)</summary>
+<details><summary><b>Easy</b> (159)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -138,6 +139,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Python | [folder](Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Python | [folder](Easy/1971-find-if-path-exists-in-graph/) |
 | 1979 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Python | [folder](Easy/1979-find-greatest-common-divisor-of-array/) |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Python | [folder](Easy/2053-kth-distinct-string-in-an-array/) |
 | 2073 | [Time Needed to Buy Tickets](https://leetcode.com/problems/time-needed-to-buy-tickets/) | Python | [folder](Easy/2073-time-needed-to-buy-tickets/) |
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | Python | [folder](Easy/2089-find-target-indices-after-sorting-array/) |
 | 2144 | [Minimum Cost of Buying Candies With Discount](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/) | Python | [folder](Easy/2144-minimum-cost-of-buying-candies-with-discount/) |

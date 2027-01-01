@@ -6,20 +6,20 @@
 
 | Difficulty | Synced to GitHub | Solved on LeetCode |
 |------------|-----------------:|--------------------:|
-| Easy | 159 | 159 |
+| Easy | 160 | 160 |
 | Medium | 126 | 127 |
 | Hard | 3 | 3 |
-| **Total** | **288** | **289** |
+| **Total** | **289** | **290** |
 
-288 problem(s), 288 solution file(s) in this repository.
-Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2026-12-31).
+289 problem(s), 289 solution file(s) in this repository.
+Solved-on-LeetCode counts are kept in sync with LeetCode (last checked 2027-01-01).
 > 1 solved problem(s) are not in this repository yet.
 
 ## Languages
 
 | Language | Files |
 |----------|------:|
-| Python | 270 |
+| Python | 271 |
 | C | 17 |
 | Python3 | 1 |
 
@@ -27,7 +27,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 
 ## Solutions
 
-<details><summary><b>Easy</b> (159)</summary>
+<details><summary><b>Easy</b> (160)</summary>
 
 | # | Problem | Language(s) | Link |
 |---|---------|-------------|------|
@@ -73,6 +73,7 @@ Browse by topic: [TOPICS.md](TOPICS.md)
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Python | [folder](Easy/0242-valid-anagram/) |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Python | [folder](Easy/0258-add-digits/) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Python | [folder](Easy/0268-missing-number/) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Python | [folder](Easy/0278-first-bad-version/) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Python | [folder](Easy/0283-move-zeroes/) |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Python | [folder](Easy/0326-power-of-three/) |
 | 342 | [Power of Four](https://leetcode.com/problems/power-of-four/) | Python | [folder](Easy/0342-power-of-four/) |

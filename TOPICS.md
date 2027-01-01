@@ -483,6 +483,30 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3723 [Maximize Sum of Squares of Digits](Medium/3723-maximize-sum-of-squares-of-digits/) - Medium
 - #3727 [Maximum Alternating Sum of Squares](Medium/3727-maximum-alternating-sum-of-squares/) - Medium
 
+## Binary Search (21)
+
+- #33 [Search in Rotated Sorted Array](Medium/0033-search-in-rotated-sorted-array/) - Medium
+- #34 [Find First and Last Position of Element in Sorted Array](Medium/0034-find-first-and-last-position-of-element-in-sorted-array/) - Medium
+- #69 [Sqrt(x)](Easy/0069-sqrtx/) - Easy
+- #74 [Search a 2D Matrix](Medium/0074-search-a-2d-matrix/) - Medium
+- #153 [Find Minimum in Rotated Sorted Array](Medium/0153-find-minimum-in-rotated-sorted-array/) - Medium
+- #154 [Find Minimum in Rotated Sorted Array II](Hard/0154-find-minimum-in-rotated-sorted-array-ii/) - Hard
+- #162 [Find Peak Element](Medium/0162-find-peak-element/) - Medium
+- #167 [Two Sum II - Input Array Is Sorted](Medium/0167-two-sum-ii-input-array-is-sorted/) - Medium
+- #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
+- #268 [Missing Number](Easy/0268-missing-number/) - Easy
+- #278 [First Bad Version](Easy/0278-first-bad-version/) - Easy
+- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
+- #300 [Longest Increasing Subsequence](Medium/0300-longest-increasing-subsequence/) - Medium
+- #349 [Intersection of Two Arrays](Easy/0349-intersection-of-two-arrays/) - Easy
+- #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
+- #441 [Arranging Coins](Easy/0441-arranging-coins/) - Easy
+- #744 [Find Smallest Letter Greater Than Target](Easy/0744-find-smallest-letter-greater-than-target/) - Easy
+- #875 [Koko Eating Bananas](Medium/0875-koko-eating-bananas/) - Medium
+- #1385 [Find the Distance Value Between Two Arrays](Easy/1385-find-the-distance-value-between-two-arrays/) - Easy
+- #1658 [Minimum Operations to Reduce X to Zero](Medium/1658-minimum-operations-to-reduce-x-to-zero/) - Medium
+- #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
+
 ## Binary Tree (21)
 
 - #94 [Binary Tree Inorder Traversal](Easy/0094-binary-tree-inorder-traversal/) - Easy
@@ -554,29 +578,6 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #938 [Range Sum of BST](Easy/0938-range-sum-of-bst/) - Easy
 - #965 [Univalued Binary Tree](Easy/0965-univalued-binary-tree/) - Easy
 - #2236 [Root Equals Sum of Children](Easy/2236-root-equals-sum-of-children/) - Easy
-
-## Binary Search (20)
-
-- #33 [Search in Rotated Sorted Array](Medium/0033-search-in-rotated-sorted-array/) - Medium
-- #34 [Find First and Last Position of Element in Sorted Array](Medium/0034-find-first-and-last-position-of-element-in-sorted-array/) - Medium
-- #69 [Sqrt(x)](Easy/0069-sqrtx/) - Easy
-- #74 [Search a 2D Matrix](Medium/0074-search-a-2d-matrix/) - Medium
-- #153 [Find Minimum in Rotated Sorted Array](Medium/0153-find-minimum-in-rotated-sorted-array/) - Medium
-- #154 [Find Minimum in Rotated Sorted Array II](Hard/0154-find-minimum-in-rotated-sorted-array-ii/) - Hard
-- #162 [Find Peak Element](Medium/0162-find-peak-element/) - Medium
-- #167 [Two Sum II - Input Array Is Sorted](Medium/0167-two-sum-ii-input-array-is-sorted/) - Medium
-- #209 [Minimum Size Subarray Sum](Medium/0209-minimum-size-subarray-sum/) - Medium
-- #268 [Missing Number](Easy/0268-missing-number/) - Easy
-- #287 [Find the Duplicate Number](Medium/0287-find-the-duplicate-number/) - Medium
-- #300 [Longest Increasing Subsequence](Medium/0300-longest-increasing-subsequence/) - Medium
-- #349 [Intersection of Two Arrays](Easy/0349-intersection-of-two-arrays/) - Easy
-- #378 [Kth Smallest Element in a Sorted Matrix](Medium/0378-kth-smallest-element-in-a-sorted-matrix/) - Medium
-- #441 [Arranging Coins](Easy/0441-arranging-coins/) - Easy
-- #744 [Find Smallest Letter Greater Than Target](Easy/0744-find-smallest-letter-greater-than-target/) - Easy
-- #875 [Koko Eating Bananas](Medium/0875-koko-eating-bananas/) - Medium
-- #1385 [Find the Distance Value Between Two Arrays](Easy/1385-find-the-distance-value-between-two-arrays/) - Easy
-- #1658 [Minimum Operations to Reduce X to Zero](Medium/1658-minimum-operations-to-reduce-x-to-zero/) - Medium
-- #2089 [Find Target Indices After Sorting Array](Easy/2089-find-target-indices-after-sorting-array/) - Easy
 
 ## Linked List (20)
 
@@ -964,6 +965,10 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 ## Impartial Game (1)
 
 - #1025 [Divisor Game](Easy/1025-divisor-game/) - Easy
+
+## Interactive (1)
+
+- #278 [First Bad Version](Easy/0278-first-bad-version/) - Easy
 
 ## Knuth–Morris–Pratt Algorithm (1)
 

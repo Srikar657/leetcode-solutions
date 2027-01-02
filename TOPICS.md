@@ -132,7 +132,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 - #3898 [Find the Degree of Each Vertex](Easy/3898-find-the-degree-of-each-vertex/) - Easy
 
-## String (82)
+## String (83)
 
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
 - #5 [Longest Palindromic Substring](Medium/0005-longest-palindromic-substring/) - Medium
@@ -184,6 +184,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1544 [Make The String Great](Easy/1544-make-the-string-great/) - Easy
 - #1576 [Replace All ?'s to Avoid Consecutive Repeating Characters](Easy/1576-replace-all-s-to-avoid-consecutive-repeating-characters/) - Easy
 - #1614 [Maximum Nesting Depth of the Parentheses](Easy/1614-maximum-nesting-depth-of-the-parentheses/) - Easy
+- #1796 [Second Largest Digit in a String](Easy/1796-second-largest-digit-in-a-string/) - Easy
 - #1807 [Evaluate the Bracket Pairs of a String](Medium/1807-evaluate-the-bracket-pairs-of-a-string/) - Medium
 - #1844 [Replace All Digits with Characters](Easy/1844-replace-all-digits-with-characters/) - Easy
 - #1869 [Longer Contiguous Segments of Ones than Zeros](Easy/1869-longer-contiguous-segments-of-ones-than-zeros/) - Easy
@@ -275,7 +276,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #3875 [Construct Uniform Parity Array I](Easy/3875-construct-uniform-parity-array-i/) - Easy
 - #3894 [Traffic Signal Color](Easy/3894-traffic-signal-color/) - Easy
 
-## Hash Table (48)
+## Hash Table (49)
 
 - #1 [Two Sum](Easy/0001-two-sum/) - Easy
 - #3 [Longest Substring Without Repeating Characters](Medium/0003-longest-substring-without-repeating-characters/) - Medium
@@ -306,6 +307,7 @@ Generated automatically by LeetCode GitHub Sync. Do not edit by hand.
 - #1436 [Destination City](Easy/1436-destination-city/) - Easy
 - #1512 [Number of Good Pairs](Easy/1512-number-of-good-pairs/) - Easy
 - #1658 [Minimum Operations to Reduce X to Zero](Medium/1658-minimum-operations-to-reduce-x-to-zero/) - Medium
+- #1796 [Second Largest Digit in a String](Easy/1796-second-largest-digit-in-a-string/) - Easy
 - #1807 [Evaluate the Bracket Pairs of a String](Medium/1807-evaluate-the-bracket-pairs-of-a-string/) - Medium
 - #1876 [Substrings of Size Three with Distinct Characters](Easy/1876-substrings-of-size-three-with-distinct-characters/) - Easy
 - #2053 [Kth Distinct String in an Array](Easy/2053-kth-distinct-string-in-an-array/) - Easy
